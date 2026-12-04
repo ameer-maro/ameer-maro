@@ -21,6 +21,8 @@
 
 ## ⚡ Inside the workshop
 
+<img align="right" src="./assets/coding.svg" width="120" alt="Hands typing on a blue keyboard"/>
+
 I explore web development, AI-powered applications and creative interfaces. My goal is to turn curiosity into useful, working software.
 
 **Technology interests:** HTML · CSS · JavaScript · React · AI · Git · GitHub
