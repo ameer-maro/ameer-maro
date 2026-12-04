@@ -1,51 +1,42 @@
 <div align="center">
 
-<img src="./assets/identity.svg" width="100%" alt="Ameer Marwan animated developer identity"/>
+<img src="./assets/build-lab.svg" width="100%" alt="Ameer Marwan — The Build Lab"/>
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+ideas+into+digital+experiences;Exploring+AI+and+web+technology;Always+building.+Always+learning.)](https://github.com/ameer-maro)
+### A digital workshop for ideas that deserve to exist.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-1677D2?style=for-the-badge&logo=github)](https://github.com/ameer-maro?tab=repositories)
+[Explore my repositories](https://github.com/ameer-maro?tab=repositories) · [My GitHub activity](https://github.com/ameer-maro#contribution-graph)
 
 </div>
 
-## 01 / Developer identity
+## 🧩 The project constellation
 
-I’m Ameer Marwan, a developer exploring web technology, AI-powered tools and creative digital experiences. I enjoy turning everyday problems into projects worth building.
+<img src="./assets/project-map.svg" width="100%" alt="Mind map of my four projects"/>
 
-## 02 / Project universe
+| Project | What I'm exploring |
+|---|---|
+| [🌱 AgriPulse](https://github.com/ameer-maro/AgriPulse) | Intelligent agricultural tools |
+| [👑 ROYAL](https://github.com/ameer-maro/ROYAL) | Digital tools and experiences |
+| [🍌 Peel-Lab](https://github.com/ameer-maro/Peel-Lab) | Food observation and science |
+| [💻 Ameer](https://github.com/ameer-maro/Ameer) | Personal development project |
 
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| 🌱 **AgriPulse** | Agricultural intelligence | [Repository](https://github.com/ameer-maro/AgriPulse) |
-| 👑 **ROYAL** | Featured project | [Repository](https://github.com/ameer-maro/ROYAL) |
-| 🍌 **Peel-Lab** | Science and food observation | [Repository](https://github.com/ameer-maro/Peel-Lab) |
-| 💻 **Ameer** | Personal project | [Repository](https://github.com/ameer-maro/Ameer) |
+## ⚡ Inside the workshop
 
-## 03 / Technology interests
+I explore web development, AI-powered applications and creative interfaces. My goal is to turn curiosity into useful, working software.
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,github,vercel&theme=dark" alt="Technology interests"/>
-</div>
+**Technology interests:** HTML · CSS · JavaScript · React · AI · Git · GitHub
 
-## 04 / Live developer telemetry
+## 🧠 How an idea becomes a project
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ameer-maro&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img src="https://streak-stats.demolab.com?user=ameer-maro&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ameer-maro&theme=react-dark&hide_border=true" width="100%" alt="Activity graph"/>
-<img src="https://github-profile-trophy.vercel.app/?username=ameer-maro&theme=algolia&no-frame=true&row=1" alt="GitHub trophies"/>
-</div>
+<img src="./assets/process.svg" width="100%" alt="Animated development process: Discover, Design, Build, Test, Improve"/>
 
-## 05 / Contribution orbit
+## 📡 Developer activity
 
-<div align="center">
-<img src="./assets/orbit.svg" width="100%" alt="Animated blue circuit orbit"/>
-</div>
+Explore my [repositories](https://github.com/ameer-maro?tab=repositories) and [native GitHub contribution history](https://github.com/ameer-maro#contribution-graph) for actual activity and project updates.
+
+<img src="./assets/orbit.svg" width="100%" alt="Animated circuit"/>
 
 <div align="center">
 
-**Ideas are only the beginning. Build what comes next.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,100:1687ee&height=100&section=footer&animation=fadeIn" width="100%" alt="Blue wave footer"/>
+**Keep questioning. Keep creating. Keep building.**
 
 </div>
