@@ -2,11 +2,15 @@
 
 <img src="./assets/build-lab.svg" width="100%" alt="Ameer Marwan — The Build Lab"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Creative+Developer;Building+AI-powered+experiences;Turning+ideas+into+working+software" alt="Animated introduction"/>
+
 ### A digital workshop for ideas that deserve to exist.
 
 [Explore my repositories](https://github.com/ameer-maro?tab=repositories) · [My GitHub activity](https://github.com/ameer-maro#contribution-graph)
 
 </div>
+
+<img src="./assets/creative-system.svg" width="100%" alt="Animated creative workspace"/>
 
 ## 🧩 The project constellation
 
@@ -16,7 +20,7 @@
 |---|---|
 | [🌱 AgriPulse](https://github.com/ameer-maro/AgriPulse) | Intelligent agricultural tools |
 | [👑 ROYAL](https://github.com/ameer-maro/ROYAL) | Digital tools and experiences |
-| [🍌 Peel-Lab](https://github.com/ameer-maro/Peel-Lab) | Food observation and science |
+| [🍌 Peel-Lab](https://github.com/ameer-maro/Peel-Lab) | AI banana observation, pixel analysis and scientific comparison · [Live demo](https://peellab-app.vercel.app) |
 | [💻 Ameer](https://github.com/ameer-maro/Ameer) | Personal development project |
 
 ## ⚡ Inside the workshop
@@ -26,6 +30,10 @@
 I explore web development, AI-powered applications and creative interfaces. My goal is to turn curiosity into useful, working software.
 
 **Technology interests:** HTML · CSS · JavaScript · React · AI · Git · GitHub
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vercel&amp;theme=dark" alt="Technology icons"/>
+</div>
 
 ## 🧠 How an idea becomes a project
 
