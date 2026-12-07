@@ -14,14 +14,19 @@
 
 ## 🧩 The project constellation
 
-<img src="./assets/project-map.svg" width="100%" alt="Mind map of my four projects"/>
+<img src="./assets/project-map.svg" width="100%" alt="Mind map of my eight projects"/>
 
 | Project | What I'm exploring |
 |---|---|
+| [🧲 MagnetoRoots](https://github.com/ameer-maro/MagnetoRoots) | Magnetic-field seed growth experiment · [Live demo](https://magnetoroots.vercel.app) |
+| [🔊 EchoVision](https://github.com/ameer-maro/EchoVision) | Explore the EchoVision project |
+| [✦ AstraForge](https://github.com/ameer-maro/AstraForge) | Explore the AstraForge project |
+| [⚡ OpCode](https://github.com/ameer-maro/OpCode) | Explore the OpCode project |
 | [🌱 AgriPulse](https://github.com/ameer-maro/AgriPulse) | Intelligent agricultural tools |
 | [👑 ROYAL](https://github.com/ameer-maro/ROYAL) | Digital tools and experiences |
 | [🍌 Peel-Lab](https://github.com/ameer-maro/Peel-Lab) | AI banana observation, pixel analysis and scientific comparison · [Live demo](https://peellab-app.vercel.app) |
 | [💻 Ameer](https://github.com/ameer-maro/Ameer) | Personal development project |
+
 
 ## ⚡ Inside the workshop
 
