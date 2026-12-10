@@ -18,8 +18,6 @@
 
 [<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=38BDF8&center=true&width=650&lines=NEW+PROJECT+%3A+CODEVERSE;Every+line+builds+a+universe" alt="CodeVerse animated announcement"/>](https://github.com/ameer-maro/CodeVerse-)
 
-[<img src="https://raw.githubusercontent.com/ameer-maro/CodeVerse-/main/public/codeverse-tour.gif" width="85%" alt="CodeVerse cinematic tour"/>](https://github.com/ameer-maro/CodeVerse-)
-
 </div>
 
 <img src="./assets/project-map.svg" width="100%" alt="Earlier project constellation"/>
